@@ -4,11 +4,11 @@ header {
   height: 5rem;
   justify-content: space-between;
   align-items: 5rem;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.375);
   padding: 0 2rem;
   align-items: center;
   background-color:rgb(92, 153, 145);
   color:aliceblue;
+  font-family:Arial, Helvetica, sans-serif;
 
    .links{
 
